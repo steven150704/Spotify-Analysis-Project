@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+.cache
+*.cache
+
+# Data (raw pulls shouldn't be committed - contains personal listening data)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Jupyter
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
