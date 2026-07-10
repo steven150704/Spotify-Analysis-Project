@@ -12,9 +12,15 @@ taste has evolved.
    ```bash
    pip install -r requirements.txt
    ```
-3. Copy `.env.example` to `.env` and fill in your Client ID / Secret:
+3. Create a .env file and fill in your Client ID / Secret:
    ```bash
-   cp .env.example .env
+   touch .env
+   ```
+   - within the .env file place the following:
+   ```
+   SPOTIPY_CLIENT_ID=your_client_id_here
+   SPOTIPY_CLIENT_SECRET=your_client_secret_here
+   SPOTIPY_REDIRECT_URI=http://127.0.0.1:8888/callback
    ```
 4. Run the notebooks in order:
    - `notebooks/01_data_collection.ipynb` — authenticates and pulls your data
