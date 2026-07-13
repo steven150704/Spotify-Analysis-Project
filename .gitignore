@@ -21,3 +21,6 @@ venv/
 
 # OS
 .DS_Store
+
+# Other
+data/Note.txt
