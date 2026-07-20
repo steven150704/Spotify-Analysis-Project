@@ -72,6 +72,7 @@ up a good sized time series.
 
 ## Project structure
 
+```
 ├── notebooks/
 │   ├── Data_Collection.ipynb
 │   └── Data_Analysis.ipynb
@@ -83,6 +84,7 @@ up a good sized time series.
 │   └── processed/   # gitignored
 ├── requirements.txt
 └── .env.example
+```
 
 ## Stack
 
