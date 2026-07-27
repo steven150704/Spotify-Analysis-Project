@@ -34,7 +34,7 @@ A few things this analysis surfaced about my own listening:
 - **June 2023 was my biggest month** for adding tracks (160) and
   discovering new artists (59)
 
-![Library growth over time](images/library_growth.png)
+![Library growth over time](images/library_growth_over_time.png)
 
 - **73.8% of albums in my library have just one saved track** — most of what
   I listen to isn't entire albums
