@@ -28,8 +28,14 @@ A few things this analysis surfaced about my own listening:
 - **2,192 saved tracks** from **641 unique artists** (3.4 tracks/artist on
   average) — a fairly wide-spread library, with my top 10 artists making up
   only 18.6% of the total
-- **June 2023 was my biggest month** for both adding tracks (160) and
-  discovering new artists (59) — this was clearly not steady growth
+
+![Most-saved artists in library](images/artist_concentration.png)
+
+- **June 2023 was my biggest month** for adding tracks (160) and
+  discovering new artists (59)
+
+![Library growth over time](images/library_growth.png)
+
 - **73.8% of albums in my library have just one saved track** — most of what
   I listen to isn't entire albums
 - **Median release year: 2016** — despite long-time favorites like Led
@@ -40,6 +46,8 @@ A few things this analysis surfaced about my own listening:
   Sabbath actively breaking into rotation
 - Only **10.6% of recent plays were repeats** — I mostly move through new
   tracks rather than looping the same songs
+
+![When I listen](images/time_distrobution.png)
 
 *It would be interesting to compare this album-vs-singles split against
 other listeners' libraries — is a ~74% singles rate typical, or unusually
