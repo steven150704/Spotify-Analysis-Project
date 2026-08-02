@@ -108,7 +108,7 @@ up a good sized time series.
 ├── notebooks/
 │   ├── Data_Collection.ipynb
 │   └── Data_Analysis.ipynb
-├── src/
+├── sripts/
 │   ├── spotify_auth.py
 │   └── data_fetch.py
 ├── data/
@@ -117,6 +117,15 @@ up a good sized time series.
 ├── requirements.txt
 └── .env.example
 ```
+
+## Resources
+
+For more context on how the Spotify API authentication and data fetching works, check out these resources:
+
+- [Spotify API OAuth - Automate Getting User Playlists (Complete Tutorial)](https://www.youtube.com/watch?v=olY_2MW4Eik) — walks through building a Python program to fetch user playlists using OAuth.
+- [How to Use Spotify's API with Python (Tech With Tim)](https://www.youtube.com/watch?v=WAmEZBEeNmg) — covers getting an access token and writing a program to pull artist/track data.
+- [Python Spotify API Tutorials (Playlist)](https://www.youtube.com/playlist?list=PL1TBkFFBtagorhLzvm5dCA1cOqJKxnWNz) — full series covering the API reference, authorization flows, and rate limits.
+- [Official Spotify Web API Documentation](https://developer.spotify.com/documentation/web-api) — the source of truth for endpoints, scopes, and authentication flows.
 
 ## Stack
 
