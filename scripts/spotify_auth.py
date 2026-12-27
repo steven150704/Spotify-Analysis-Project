@@ -40,7 +40,7 @@ def get_spotify_client() -> spotipy.Spotify:
 
 
 if __name__ == "__main__":
-    # run python src/spotify_auth.py to confirm auth works
+    # run python scripts/spotify_auth.py to confirm auth works
     sp = get_spotify_client()
     me = sp.current_user()
     print(f"Authenticated as: {me['display_name']} ({me['id']})")
