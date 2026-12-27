@@ -9,17 +9,17 @@ built over time, top tracks/artists, and listening patterns by time of day.
 **Library composition** — what's in my saved library, and how it came to be
 
 - Library growth over time — added tracks per month, observing if growth is steady or in bunches
-- New artist discovery — does growth of saved library size come from new artists or just more of ones I already had
+- New-to-library artists — when artists first appear in the saved-track collection
 - Artist concentration — how much of the library comes from a handful of favorites vs. how spread out it is
-- Album vs. singles listener — do I save whole albums, just a couple of tracks
+- Tracks saved per album — how many tracks I have saved from each artist/album combination
 - Release date distribution — how old the music in my library skews
 - Track duration by era — whether the songs I save have gotten longer or shorter across decades
 
 **Listening behavior** — how I engage with music day to day
 
-- Time-of-day / day-of-week patterns — when I listen most
-- Repeat-listen behavior — how much of recent listening is the same tracks on loop vs. new plays
-- Long-time favorites vs. new discoveries — comparing short-term and long-term top artists and tracks
+- Time-of-day / day-of-week patterns — when I listen most (timestamps shown in UTC)
+- Repeat-listen behavior — how often the same Spotify track appears more than once in the collected recent-play history
+- Short-term vs. long-term favorites — comparing artists and tracks in Spotify’s short-term and long-term top lists
 
 ## Findings
 
@@ -32,20 +32,16 @@ A few things this analysis surfaced about my own listening:
 ![Most-saved artists in library](images/artist_concentration.png)
 
 - **June 2023 was my biggest month** for adding tracks (160) and
-  discovering new artists (59)
+  adding artists not previously represented in my saved library (59)
 
 ![Library growth over time](images/library_growth_over_time.png)
 
-- **73.8% of albums in my library have just one saved track** — most of what
-  I listen to isn't entire albums
+- **73.8% of artist/album combinations have just one saved track** — a rough indicator of single-track saving, not a definitive measure of whether I listened to an entire album
 - **Median release year: 2016** — despite long-time favorites like Led
   Zeppelin and Guns N' Roses, the library skews toward recent music overall,
   which makes sense given my age
-- **36 long-time favorite artists** show up in both my short-term and
-  long-term top artists, vs. 14 recent discoveries like Radiohead and Black
-  Sabbath actively breaking into rotation
-- Only **10.6% of recent plays were repeats** — I mostly move through new
-  tracks rather than looping the same songs
+- **36 artists** appear in both my short-term and long-term top-artist lists, while 14 appear only in the short-term list, including Radiohead and Black Sabbath
+- Repeat listening is calculated using Spotify track IDs, so different recordings with the same title are not treated as the same track. Rerun the notebook against the local listening-history data before reporting a percentage.
 
 ![When I listen](images/time_distrobution.png)
 
