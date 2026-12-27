@@ -76,16 +76,11 @@ shipping a chart that has nothing to show.
    ```bash
    pip install -r requirements.txt
    ```
-3. Create a .env file and fill in your Client ID / Secret:
+3. Copy the example environment file and add your Spotify app credentials:
    ```bash
-   touch .env
+   cp .env.example .env
    ```
-   - within the .env file place the following:
-   ```
-   SPOTIPY_CLIENT_ID=your_client_id_here
-   SPOTIPY_CLIENT_SECRET=your_client_secret_here
-   SPOTIPY_REDIRECT_URI=http://127.0.0.1:8888/callback
-   ```
+   Open `.env` and replace the placeholder values with your Client ID and Client Secret. Keep this file local; it is excluded from Git by `.gitignore`.
 4. Run the notebooks in order:
    - `notebooks/Data_Collection.ipynb` — authenticates and pulls data
      into `data/raw/`
