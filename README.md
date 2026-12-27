@@ -31,8 +31,7 @@ A few things this analysis surfaced about my own listening:
 
 ![Most-saved artists in library](images/artist_concentration.png)
 
-- **June 2023 was my biggest month** for adding tracks (160) and
-  adding artists not previously represented in my saved library (59)
+- **June 2023 was my biggest month** for adding tracks (160)
 
 ![Library growth over time](images/library_growth_over_time.png)
 
@@ -41,7 +40,7 @@ A few things this analysis surfaced about my own listening:
   Zeppelin and Guns N' Roses, the library skews toward recent music overall,
   which makes sense given my age
 - The short-term and long-term top lists show both overlapping favorites and artists or tracks appearing only in the short-term rankings. These comparisons use Spotify IDs to distinguish artists and recordings reliably.
-- Repeat listening is calculated using Spotify track IDs, so different recordings with the same title are not treated as the same track. Rerun the notebook against the local listening-history data before reporting a percentage.
+- Repeat listening is calculated using Spotify track IDs, so different recordings with the same title are not treated as the same track. A repeat-play percentage is omitted until the revised calculation is run against the local listening-history data.
 
 ![When I listen](images/time_distrobution.png)
 
