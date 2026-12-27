@@ -40,7 +40,7 @@ A few things this analysis surfaced about my own listening:
 - **Median release year: 2016** — despite long-time favorites like Led
   Zeppelin and Guns N' Roses, the library skews toward recent music overall,
   which makes sense given my age
-- **36 artists** appear in both my short-term and long-term top-artist lists, while 14 appear only in the short-term list, including Radiohead and Black Sabbath
+- The short-term and long-term top lists show both overlapping favorites and artists or tracks appearing only in the short-term rankings. These comparisons use Spotify IDs to distinguish artists and recordings reliably.
 - Repeat listening is calculated using Spotify track IDs, so different recordings with the same title are not treated as the same track. Rerun the notebook against the local listening-history data before reporting a percentage.
 
 ![When I listen](images/time_distrobution.png)
