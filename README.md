@@ -8,8 +8,8 @@ built over time, top tracks/artists, and listening patterns by time of day.
 
 **Library composition** — what's in my saved library, and how it came to be
 
-- Library growth over time — added tracks per month, observing if growth is steady or in buches
-- New artist discovery — does growth of saved libary size come from new artists or just more of ones I already had
+- Library growth over time — added tracks per month, observing if growth is steady or in bunches
+- New artist discovery — does growth of saved library size come from new artists or just more of ones I already had
 - Artist concentration — how much of the library comes from a handful of favorites vs. how spread out it is
 - Album vs. singles listener — do I save whole albums, just a couple of tracks
 - Release date distribution — how old the music in my library skews
@@ -52,7 +52,7 @@ A few things this analysis surfaced about my own listening:
 *It would be interesting to compare this album-vs-singles split against
 other listeners' libraries — is a ~74% singles rate typical, or unusually
 high/low? Without access to aggregate Spotify data, that's outside what
-this project can answer, but is a future direciton*
+this project can answer, but is a future direction*
 
 ## Known Spotify API limitations
 
@@ -87,7 +87,7 @@ shipping a chart that has nothing to show.
    SPOTIPY_REDIRECT_URI=http://127.0.0.1:8888/callback
    ```
 4. Run the notebooks in order:
-   - `notebooks/Data_Collection.ipynb` — to authenticates and pull data
+   - `notebooks/Data_Collection.ipynb` — authenticates and pulls data
      into `data/raw/`
    - `notebooks/Data_Analysis.ipynb` — analysis of the collected data
 
@@ -108,7 +108,7 @@ up a good sized time series.
 ├── notebooks/
 │   ├── Data_Collection.ipynb
 │   └── Data_Analysis.ipynb
-├── sripts/
+├── scripts/
 │   ├── spotify_auth.py
 │   └── data_fetch.py
 ├── data/
